@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="theme-color" content="#101923" />
+  <meta name="description" content="SUNSET CITY — an open-world browser driving and city sandbox." />
+  <title>SUNSET CITY</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="loading"><div class="brand">SUNSET CITY</div><div class="loading-track"><i></i></div><small>BUILDING THE CITY…</small></div>
+  <header id="topbar">
+    <div class="brand-mini">SUNSET <b>CITY</b></div>
+    <div class="stats"><span id="money">$ 500</span><span id="health">♥ 100</span><span id="wanted">☆☆☆☆☆</span></div>
+  </header>
+  <div id="mission">Explore the city · Find a car · Visit a shop</div>
+  <div id="hint"></div>
+  <div id="minimap-wrap"><canvas id="minimap" width="180" height="180"></canvas><span>N</span></div>
+  <div id="toast"></div>
+  <div id="help"><b>CONTROLS</b><br>WASD / arrows — move & drive<br>E — enter / exit / interact<br>Space — handbrake · Shift — sprint<br>F — shop · R — reset</div>
+  <div id="mobile-ui">
+    <div id="stick-zone"><div id="stick-base"><div id="stick-knob"></div></div></div>
+    <div id="drive-buttons"><button data-control="brake" class="touch-btn">BRAKE</button><button data-control="gas" class="touch-btn gas">GO</button></div>
+    <div id="action-buttons"><button data-control="jump" class="touch-btn">JUMP</button><button data-control="handbrake" class="touch-btn">DRIFT</button><button data-control="interact" class="touch-btn action">ENTER</button><button data-control="sprint" class="touch-btn">RUN</button></div>
+  </div>
+  <div id="rotate-note">For the best view, rotate your phone to landscape.</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
